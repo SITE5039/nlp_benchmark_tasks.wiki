@@ -3,8 +3,8 @@ This page outlines about the requirements that needs to be met to roll out NBT v
 As most of the contributors work on distinct research directions, the evolution of NBT would be 
 a breadth-wise addition of downstream NLP tasks instead of depth-wise. 
 
-As far as v0.01 is concerned, after an initial discussion between [Ziqiao](https://github.com/ZiqiaoWangGeothe), 
-[Runzhi](https://github.com/rzTian), and [Dwarak](https://github.com/yottabytt), they came up with the following set of approaches and requirements to take the project forward.
+As far as v0.01 is concerned, after an initial discussion between [ZiqiaoWangGeothe](https://github.com/ZiqiaoWangGeothe), 
+[rzTian](https://github.com/rzTian), and [yottabytt](https://github.com/yottabytt), they came up with the following set of approaches and requirements to take the project forward.
 
 - Stick to Python 3.6 and Pytorch 1.1 (The stable version at this point in time). 
 - Bucketize the downstream tasks according to distinct and widely accepted measures of performance. For example, 
