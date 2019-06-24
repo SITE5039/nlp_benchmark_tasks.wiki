@@ -20,7 +20,7 @@ The above table can briefly give an idea of how they have planned to choose and 
 The tasks are actually chosen by considering those for which the current performance metrics are relatively lesser than the tasks that were not chosen. By breadth-wise, they mean picking applications row-wise. The above table is definitely subject to change in the future (They believe the change would mostly be in terms of the new additions to it). 
 
 For identifying task, datasets and current state-of-the-art(SOTA) code, they have planned to check with 
-[http://nlpprogress.com](NLP-progress).  
+[NLP-progress](http://nlpprogress.com).  
 
 
 
